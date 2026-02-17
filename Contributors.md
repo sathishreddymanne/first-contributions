@@ -3223,3 +3223,4 @@ I am Lakshya Sharma and making my first open source contribution
   [Bishal Baral] - (https://github.com/Bishal-Baral07) - is hansome
 - [Justin Velliyath](https://github.com/justinvelliyath0)
 - [Himanshu Firke](https://github.com/himanshu-firke/)
+- [Sathish Reddy Manne](https://github.com/sathishreddymanne) - My first open source contribution 🚀
